@@ -132,6 +132,7 @@ streamlit run app.py            # http://localhost:8501
 ```bash
 python cli.py evaluate          # prints Top-1 and Top-3 accuracy
 ```
+Top-1 accuracy: 12/12 = 100%    Top-3 accuracy: 12/12 = 100%
 
 ## 5. Project structure
 ```
@@ -145,3 +146,7 @@ docker-compose.yml  runs the Endee server
 ## 6. Limitations and ideas
 - Scanned PDFs (images without text) aren't supported. OCR could be added.
 - Next ideas: hybrid keyword + semantic search, chat memory for follow-up questions, more file types (DOCX).
+
+
+![alt text](image.png)
+![alt text](image-1.png)
