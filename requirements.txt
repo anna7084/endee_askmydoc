@@ -1,0 +1,7 @@
+# Endee open-source server speaks API v1, which matches the 0.1.x Python SDK
+endee==0.1.27
+google-genai>=1.30
+streamlit>=1.40
+pypdf>=4.0
+python-dotenv>=1.0
+numpy>=2.2.4

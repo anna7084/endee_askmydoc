@@ -1,0 +1,17 @@
+# Endee vector database (free, open-source server)
+services:
+  endee:
+    image: endeeio/endee-server:latest
+    container_name: endee-server
+    ports:
+      - "8080:8080"        # API: http://localhost:8080/api/v1   Dashboard: http://localhost:8080
+    ulimits:
+      nofile:
+        soft: 100000
+        hard: 100000
+    volumes:
+      - endee-data:/data   # Docker-managed volume (Endee checks for >= 10 GB free space here)
+    restart: unless-stopped
+
+volumes:
+  endee-data:
